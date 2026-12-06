@@ -1,0 +1,6 @@
+makefun-keypair.json
+*keypair*.json
+wallet.json
+candidates.md
+out/
+node_modules/
